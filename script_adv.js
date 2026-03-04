@@ -18,7 +18,7 @@ function getPercentile(arr, p) {
 }
 
 // 🚨 เปลี่ยน URL เป็นของคุณที่นี่
-const API_URL = "https://script.google.com/macros/s/AKfycby4zmatIMhxh2K4PIiabU5qhgEiJT2RMWhY7N_0TGi9DalIfrGsthWd_6NXj62UQrhc/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbxTGmOcV5Hb3gqCJFRUlMCCpHrOGcMXn8YmMfaKyOl3UzvO1eQVyLrfYGW4q4gGFev8FA/exec";
 
 Chart.register(ChartDataLabels);
 
